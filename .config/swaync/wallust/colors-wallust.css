@@ -1,0 +1,12 @@
+/* ---- 💫 https://github.com/JaKooLit 💫 ---- */  
+ /* wallust template - colors-swaync */
+
+@define-color text #F6E5DD;
+@define-color background rgba(26,27,29,0.25);
+@define-color background-alt #1A1B1D;
+@define-color cursor #8F888B;
+@define-color hovered #858596;
+@define-color button-background #AC8777;
+@define-color button-active #52525B;
+@define-color border #565762;
+@define-color urgent #EAD1C6;
